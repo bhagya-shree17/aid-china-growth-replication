@@ -10,7 +10,7 @@ This project replicates the core results of Dreher, Fuchs, Parks, Strange, and T
 
 ## What this replication does
 
-- **Matches the OLS baseline exactly** and recovers the 2SLS estimates within the paper's reported range.
+- **Matches the OLS baseline closely** and recovers the 2SLS estimates within the paper's reported range.
 - **Implements Swamy-Arora random-effects GLS and cluster-robust variance estimators from scratch**, since no Python library reproduces Stata's `xtreg` behaviour.
 - **Extends the panel to 2016** to test lag structure.
 - **Diagnoses every divergence** from the published results — including a first-stage Kleibergen-Paap *F* of **8,097** in the Western-aid regressions, which revealed instrument collinearity collapsing 2SLS toward OLS.
